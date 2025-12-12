@@ -156,3 +156,6 @@ The system requires the following configurations:
   - Progress indicators
   - Error message display
 
+## 🏃 Startup
+streamlit run src\sts\index.py
+http://localhost:8501/
